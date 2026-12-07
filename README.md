@@ -13,3 +13,7 @@ https://madamweb.awerminds.tech
 https://awerminds.tech
 
 This repository contains the standalone MadamWeb website. It is deployed through GitHub Pages from the `main` branch.
+
+## Architecture
+
+[Components, data flow and maintenance notes](ARCHITECTURE.md)
